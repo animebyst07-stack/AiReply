@@ -1,0 +1,6 @@
+{
+  "name": "TG AI Agents",
+  "description": "Управление Telegram-аккаунтами с ИИ-агентами, настройкой FavoriteAPI, OpenRouter и симуляцией диалогов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

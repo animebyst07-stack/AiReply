@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered Paper Airplane style representation -->
+    <path
+        android:pathData="M30,52 L78,30 L64,76 L54,58 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#0A84FF"
+        android:fillColor="#150A84FF"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+        
+    <!-- Robotic/AI glowing orb inside safe boundaries -->
+    <path
+        android:pathData="M54,58 L46,74 L52,62 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#64D2FF"
+        android:fillColor="#00000000"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <!-- Glowing futuristic center spark -->
+    <group
+        android:pivotX="54"
+        android:pivotY="44">
+        <path
+            android:pathData="M54,36 L54,52"
+            android:strokeWidth="3.5"
+            android:strokeColor="#30D158"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M46,44 L62,44"
+            android:strokeWidth="3.5"
+            android:strokeColor="#30D158"
+            android:strokeLineCap="round" />
+    </group>
+</vector>
